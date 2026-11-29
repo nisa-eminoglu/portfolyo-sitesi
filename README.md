@@ -2,7 +2,7 @@
 
 > Web Programlama dersi (MBLP213) dönem sonu projesidir. Sitedeki kişi, projeler, sertifikalar ve blog yazıları **kurgusaldır**.
 
-**Canlı site:** https://KULLANICI-ADI.github.io/portfolyo-sitesi/
+**Canlı site:** https://nisa-eminoglu.github.io/portfolyo-sitesi/
 
 ## Amaç
 Grafik/UI tasarımcı olan kurgusal bir kişi için hazırlanmış, çok sayfalı ve mobil uyumlu bir portfolyo sitesidir. Ziyaretçi tasarımcıyı tanıyabilir, projeleri kategoriye göre filtreleyip arayabilir ve iletişim formuyla mesaj bırakabilir.
